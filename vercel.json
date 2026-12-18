@@ -1,0 +1,61 @@
+{
+  "cleanUrls": true,
+  "trailingSlash": false,
+  "rewrites": [
+    {
+      "source": "/legal/terms",
+      "destination": "/terms.html"
+    },
+    {
+      "source": "/legal/privacy",
+      "destination": "/privacy.html"
+    },
+    {
+      "source": "/legal/refunds",
+      "destination": "/refunds.html"
+    },
+    {
+      "source": "/refund",
+      "destination": "/refunds.html"
+    },
+    {
+      "source": "/en",
+      "destination": "/index.html"
+    },
+    {
+      "source": "/en/legal/terms",
+      "destination": "/terms.html"
+    },
+    {
+      "source": "/en/legal/privacy",
+      "destination": "/privacy.html"
+    },
+    {
+      "source": "/en/legal/refunds",
+      "destination": "/refunds.html"
+    }
+  ],
+  "headers": [
+    {
+      "source": "/(.*)",
+      "headers": [
+        {
+          "key": "X-Content-Type-Options",
+          "value": "nosniff"
+        },
+        {
+          "key": "X-Frame-Options",
+          "value": "SAMEORIGIN"
+        },
+        {
+          "key": "Referrer-Policy",
+          "value": "origin-when-cross-origin"
+        },
+        {
+          "key": "Permissions-Policy",
+          "value": "camera=(), microphone=(), geolocation=()"
+        }
+      ]
+    }
+  ]
+}

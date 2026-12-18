@@ -1,0 +1,241 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>TokenFerry — One OpenAI-Compatible API Key for Frontier AI Models</title>
+  <meta name="description" content="TokenFerry is a unified, OpenAI-compatible API gateway for DeepSeek, Qwen, Kimi, GLM, MiniMax, and Hunyuan — billed in USD with pay-as-you-go pricing and no subscription." />
+  <link rel="icon" type="image/svg+xml" href="../favicon.svg" />
+  <link rel="stylesheet" href="../styles.css" />
+</head>
+<body>
+  <div class="status-banner">
+    <div class="container">
+      <strong>Infrastructure Notice:</strong> TokenFerry is currently completing a clean cloud migration for our API gateway. For billing inquiries or early access, contact <a class="link" href="mailto:hello@tokenferry.com">hello@tokenferry.com</a>.
+    </div>
+  </div>
+
+  <header class="site-header">
+    <div class="container header-inner">
+      <a class="brand" href="../">
+        <img src="../favicon.svg" alt="TokenFerry logo" />
+        <span>TokenFerry</span>
+      </a>
+      <nav class="nav" aria-label="Main navigation">
+        <a href="#features">Features</a>
+        <a href="#models">Models</a>
+        <a href="#pricing">Pricing</a>
+        <a href="../terms/">Terms</a>
+        <a href="../privacy/">Privacy</a>
+        <a href="../refunds/">Refunds</a>
+      </nav>
+      <a class="btn btn-primary btn-sm" href="mailto:hello@tokenferry.com?subject=TokenFerry%20API%20Access">Contact Support</a>
+    </div>
+  </header>
+
+  <main>
+    <section class="hero">
+      <div class="container hero-grid">
+        <div>
+          <div class="eyebrow">
+            <span class="eyebrow-dot" aria-hidden="true"></span>
+            OpenAI-compatible · USD-billed · Pay-as-you-go
+          </div>
+          <h1>One API key for frontier Chinese &amp; global AI models.</h1>
+          <p class="lead">
+            Drop-in replacement for <code>api.openai.com</code>. Point your existing OpenAI SDK at TokenFerry, switch the model field to DeepSeek, Qwen, Kimi, GLM, MiniMax, or Hunyuan, and pay only for what you use in USD.
+          </p>
+          <div class="hero-actions">
+            <a class="btn btn-primary" href="mailto:hello@tokenferry.com?subject=TokenFerry%20API%20Access">Request API Access →</a>
+            <a class="btn btn-secondary" href="#pricing">View Pricing</a>
+          </div>
+        </div>
+
+        <div class="code-card" aria-label="OpenAI-compatible API example">
+          <div class="code-card-head">
+            <div class="code-dots"><span></span><span></span><span></span></div>
+            <span>curl · OpenAI-compatible</span>
+          </div>
+          <pre><code><span class="tok-cmd">curl</span> https://tokenferry.com/v1/chat/completions \
+  -H <span class="tok-str">"Authorization: Bearer tf_live_..."</span> \
+  -H <span class="tok-str">"Content-Type: application/json"</span> \
+  -d '{
+    <span class="tok-key">"model"</span>: <span class="tok-str">"deepseek-chat"</span>,
+    <span class="tok-key">"messages"</span>: [
+      { <span class="tok-key">"role"</span>: <span class="tok-str">"user"</span>, <span class="tok-key">"content"</span>: <span class="tok-str">"Hello!"</span> }
+    ]
+  }'
+
+<span class="tok-cmt"># X-TF-Cost-USD: 0.0049</span>
+<span class="tok-cmt"># X-TF-Served-By: deepseek-chat</span>
+<span class="tok-cmt"># Pay-as-you-go · Balance never expires</span></code></pre>
+        </div>
+      </div>
+    </section>
+
+    <div class="ribbon">
+      <div class="container ribbon-grid">
+        <div>OpenAI-compatible SDK</div>
+        <div>6 Frontier Model Families</div>
+        <div>USD Pay-as-you-go</div>
+        <div>No Monthly Subscription</div>
+      </div>
+    </div>
+
+    <section id="features" class="band">
+      <div class="container">
+        <div class="section-head">
+          <h2>Built for developers who actually use these models daily.</h2>
+          <p>Unified authentication, normalized English error handling, and transparent USD billing across every upstream provider.</p>
+        </div>
+        <div class="grid-2">
+          <article class="card">
+            <h3>One key, every model</h3>
+            <p>Stop juggling five vendor SDKs and domestic payment rails. Point your existing OpenAI client at one endpoint, change the model field, and ship.</p>
+          </article>
+          <article class="card">
+            <h3>Transparent USD pricing</h3>
+            <p>Clear per-token rates with no hidden markups, no surprise recurring charges, and no monthly minimums.</p>
+          </article>
+          <article class="card">
+            <h3>Balance never expires</h3>
+            <p>Top up once and use your credits whenever your workload needs them. Unused paid balance never expires.</p>
+          </article>
+          <article class="card">
+            <h3>Localized to perfection</h3>
+            <p>Every error code, SSE stream, and status message is normalized and engineered for English-first developer workflows.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section id="models" class="band band-alt">
+      <div class="container">
+        <div class="section-head">
+          <h2>Six model families. One unified gateway.</h2>
+          <p>Switch between reasoning, coding, long-context, and high-throughput models with a single parameter change.</p>
+        </div>
+        <div class="grid-3">
+          <article class="card">
+            <div class="model-vendor">DeepSeek</div>
+            <h3>DeepSeek Chat &amp; Reasoner</h3>
+            <p>High-efficiency general chat, coding, and step-by-step reasoning models at frontier price-performance.</p>
+            <div class="model-ids">
+              <span class="tag">deepseek-chat</span>
+              <span class="tag">deepseek-reasoner</span>
+            </div>
+          </article>
+          <article class="card">
+            <div class="model-vendor">Alibaba Cloud</div>
+            <h3>Qwen Series</h3>
+            <p>Strong multilingual, math, and coding capabilities across flagship and fast production tiers.</p>
+            <div class="model-ids">
+              <span class="tag">qwen-max</span>
+              <span class="tag">qwen-plus</span>
+            </div>
+          </article>
+          <article class="card">
+            <div class="model-vendor">Moonshot AI</div>
+            <h3>Kimi</h3>
+            <p>Long-context document reading, synthesis, and agentic multi-turn workflows.</p>
+            <div class="model-ids">
+              <span class="tag">kimi-k2</span>
+              <span class="tag">moonshot-v1</span>
+            </div>
+          </article>
+          <article class="card">
+            <div class="model-vendor">Zhipu AI</div>
+            <h3>GLM Series</h3>
+            <p>Versatile flagship and multimodal models tuned for structured tool calling and enterprise tasks.</p>
+            <div class="model-ids">
+              <span class="tag">glm-4-plus</span>
+              <span class="tag">glm-4-air</span>
+            </div>
+          </article>
+          <article class="card">
+            <div class="model-vendor">MiniMax</div>
+            <h3>MiniMax Text</h3>
+            <p>Ultra-long context and expressive multi-turn dialogue for creative and analytical applications.</p>
+            <div class="model-ids">
+              <span class="tag">MiniMax-Text-01</span>
+            </div>
+          </article>
+          <article class="card">
+            <div class="model-vendor">Tencent</div>
+            <h3>Hunyuan</h3>
+            <p>High-throughput bilingual generation and reasoning backed by enterprise cloud infrastructure.</p>
+            <div class="model-ids">
+              <span class="tag">hunyuan-turbo</span>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section id="pricing" class="band">
+      <div class="container">
+        <div class="section-head">
+          <h2>Top up what you need. No more, no less.</h2>
+          <p>All pricing is in USD. No subscriptions or seat fees — balance never expires. Payments are processed by Paddle.com as our Merchant of Record.</p>
+        </div>
+        <div class="grid-3">
+          <div class="pricing-card">
+            <span class="tier-badge">Trial</span>
+            <div class="price">$5 <span>one-time top-up</span></div>
+            <p style="margin:0;color:var(--fg-muted);font-size:0.9rem;">Try TokenFerry for a weekend build or prototype.</p>
+            <ul class="pricing-list">
+              <li>Full OpenAI-compatible API access</li>
+              <li>All 6 model families included</li>
+              <li>Balance never expires</li>
+            </ul>
+          </div>
+          <div class="pricing-card featured">
+            <span class="tier-badge">Standard · Most Popular</span>
+            <div class="price">$25 <span>one-time top-up</span></div>
+            <p style="margin:0;color:var(--fg-muted);font-size:0.9rem;">Power your daily coding, research, and agent workflows.</p>
+            <ul class="pricing-list">
+              <li>Volume tier rate discounts</li>
+              <li>Unified USD usage reporting</li>
+              <li>14-day unused balance refund policy</li>
+            </ul>
+          </div>
+          <div class="pricing-card">
+            <span class="tier-badge">Power</span>
+            <div class="price">$100 <span>one-time top-up</span></div>
+            <p style="margin:0;color:var(--fg-muted);font-size:0.9rem;">Built for production workloads and high-volume teams.</p>
+            <ul class="pricing-list">
+              <li>Lowest per-token tier markup</li>
+              <li>Priority upstream failover routing</li>
+              <li>Direct email engineering support</li>
+            </ul>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="band" style="padding-top:0;">
+      <div class="container">
+        <div class="cta-box">
+          <div>
+            <h2>Questions about TokenFerry or your account?</h2>
+            <p>Our gateway is currently completing a clean cloud infrastructure migration. Reach out anytime for API onboarding, billing receipts, or refund requests.</p>
+          </div>
+          <a class="btn btn-primary" href="mailto:hello@tokenferry.com">Email hello@tokenferry.com</a>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <div>© 2026 TokenFerry. Pay-as-you-go AI models, no subscription.</div>
+      <div class="footer-links">
+        <a href="../terms/">Terms of Service</a>
+        <a href="../privacy/">Privacy Policy</a>
+        <a href="../refunds/">Refund Policy</a>
+        <a href="mailto:hello@tokenferry.com">hello@tokenferry.com</a>
+      </div>
+    </div>
+  </footer>
+</body>
+</html>
